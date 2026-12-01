@@ -2905,5 +2905,49 @@ window.INSTINCT_IMAGES = {
         "height": 1365
       }
     ]
+  },
+  "vol8-cherry-coke": {
+    "src": "./assets/vol8-cherry-coke.webp",
+    "width": 1200,
+    "height": 1797,
+    "candidates": [
+      {
+        "src": "./assets/vol8-cherry-coke-480.webp",
+        "width": 480,
+        "height": 719
+      },
+      {
+        "src": "./assets/vol8-cherry-coke-960.webp",
+        "width": 960,
+        "height": 1438
+      },
+      {
+        "src": "./assets/vol8-cherry-coke.webp",
+        "width": 1200,
+        "height": 1797
+      }
+    ]
+  },
+  "vol8-gladiator": {
+    "src": "./assets/vol8-gladiator.webp",
+    "width": 1178,
+    "height": 1766,
+    "candidates": [
+      {
+        "src": "./assets/vol8-gladiator-480.webp",
+        "width": 480,
+        "height": 720
+      },
+      {
+        "src": "./assets/vol8-gladiator-960.webp",
+        "width": 960,
+        "height": 1439
+      },
+      {
+        "src": "./assets/vol8-gladiator.webp",
+        "width": 1178,
+        "height": 1766
+      }
+    ]
   }
 };

@@ -3715,6 +3715,66 @@
     ]
   },
   {
+    "name": "vol8-cherry-coke",
+    "originalBytes": 169134,
+    "optimizedBytes": 412374,
+    "original": {
+      "width": 1200,
+      "height": 1797
+    },
+    "fallback": {
+      "width": 1200,
+      "height": 1797
+    },
+    "qualityChecks": [
+      {
+        "file": "vol8-cherry-coke-480.webp",
+        "quality": 85,
+        "psnr": 41.97
+      },
+      {
+        "file": "vol8-cherry-coke-960.webp",
+        "quality": 85,
+        "psnr": 43.95
+      },
+      {
+        "file": "vol8-cherry-coke.webp",
+        "quality": 85,
+        "psnr": 45.04
+      }
+    ]
+  },
+  {
+    "name": "vol8-gladiator",
+    "originalBytes": 167004,
+    "optimizedBytes": 290822,
+    "original": {
+      "width": 1178,
+      "height": 1766
+    },
+    "fallback": {
+      "width": 1178,
+      "height": 1766
+    },
+    "qualityChecks": [
+      {
+        "file": "vol8-gladiator-480.webp",
+        "quality": 85,
+        "psnr": 44.43
+      },
+      {
+        "file": "vol8-gladiator-960.webp",
+        "quality": 85,
+        "psnr": 45.59
+      },
+      {
+        "file": "vol8-gladiator.webp",
+        "quality": 85,
+        "psnr": 49.48
+      }
+    ]
+  },
+  {
     "name": "vol8-poster",
     "originalBytes": 1471710,
     "optimizedBytes": 1096288,

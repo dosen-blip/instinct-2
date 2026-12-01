@@ -465,6 +465,10 @@ window.INSTINCT_CONTENT = {
       "cover": "vol8-poster",
       "posters": ["vol8-poster"],
       "intro": "Instinct returns to City At Night for Vol. 8. From the opening groove to the last record, Grottoli, Sokotta and Alex Jimenez take us through the night.",
+      "drinks": [
+        { "name": "Cherry Coke", "note": "Featured drink", "image": "vol8-cherry-coke", "alt": "Cherry cola over ice in tall glasses garnished with cherries" },
+        { "name": "Gladiator", "note": "Featured shot", "image": "vol8-gladiator", "alt": "A shot glass nested inside a larger glass with an orange-coloured drink" }
+      ],
       "lineup": [
         { "artistIds": ["grottoli"], "profileId": "grottoli", "label": "Grottoli", "time": "10:00 PM–11:30 PM", "role": "Opener" },
         { "artistIds": ["sokotta"], "profileId": "sokotta", "label": "Sokotta", "time": "11:30 PM–1:00 AM" },
